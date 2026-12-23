@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm MichelleSherman1984 🔐
 
-<!--
-**MichelleSherman1984/MichelleSherman1984** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer who is into baking bread
 
-Here are some ideas to get you started:
+One more refactor. | Mobile developer · Go · Polish & English speaker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Hungarian, Norwegian & a bit of Hebrew
+
+**Off-screen:** Loves film photography and bouldering. Happiest with a coffee and a blank page.
+
+**Interests:** CLI design and web performance
+
+**Daily drivers:** Python & FastAPI, Elixir, Python & Flask, JavaScript, R, Go
+
+**Who am I:** Network engineer · Swift & iOS.
